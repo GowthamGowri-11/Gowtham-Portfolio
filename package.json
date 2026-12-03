@@ -9,7 +9,7 @@
     "react-dom": "^18.2.0",
     "react-icons": "^4.11.0",
     "react-intersection-observer": "^9.5.2",
-    "react-scripts": "5.0.1"
+    "react-scripts": "^5.0.1"
   },
   "scripts": {
     "start": "react-scripts start",
@@ -33,5 +33,12 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
+  },
+  "overrides": {
+    "postcss": "^8.5.23",
+    "uuid": "^11.1.1",
+    "serialize-javascript": "^7.1.4",
+    "underscore": "^1.13.8",
+    "@tootallnate/once": "^2.0.1"
   }
 }
